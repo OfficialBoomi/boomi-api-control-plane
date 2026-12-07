@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.3
+
+- Update the as-is disclaimer in plugin and skill READMEs
+
+
 ## 0.0.2
 
 - boomi-api-control-plane: skill content (scope, credentials, object model, workflows, payload templates), references (concept model, API conventions), and CLI scripts (common library plus env-check, org, gateway, environment, discovery, api, product, plan, application, subscription, approval, governance, job)
